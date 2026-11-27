@@ -1,3 +1,4 @@
+<img width="214" height="120" alt="Eminem_Stan_2026_11_21_02_38_32" src="https://github.com/user-attachments/assets/ee464b6d-e0a0-4539-ac8b-c09dd7d02301" />
 # Lyrics Glass
 
 A floating lyrics window for Spotify on Windows. It looks like oil on frosted glass: translucent, blurred, glowing, and animated. It's a [Spicetify](https://spicetify.app) extension, and one PowerShell command installs it.
